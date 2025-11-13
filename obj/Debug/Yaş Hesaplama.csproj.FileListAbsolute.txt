@@ -1,0 +1,20 @@
+C:\Users\ZAFER\source\repos\Yaş Hesaplama\bin\Debug\Yaş Hesaplama.exe.config
+C:\Users\ZAFER\source\repos\Yaş Hesaplama\bin\Debug\Yaş Hesaplama.exe
+C:\Users\ZAFER\source\repos\Yaş Hesaplama\bin\Debug\Yaş Hesaplama.pdb
+C:\Users\ZAFER\source\repos\Yaş Hesaplama\obj\Debug\Yaş Hesaplama.csproj.AssemblyReference.cache
+C:\Users\ZAFER\source\repos\Yaş Hesaplama\obj\Debug\Yaş_Hesaplama.Form1.resources
+C:\Users\ZAFER\source\repos\Yaş Hesaplama\obj\Debug\Yaş_Hesaplama.Properties.Resources.resources
+C:\Users\ZAFER\source\repos\Yaş Hesaplama\obj\Debug\Yaş Hesaplama.csproj.GenerateResource.cache
+C:\Users\ZAFER\source\repos\Yaş Hesaplama\obj\Debug\Yaş Hesaplama.csproj.CoreCompileInputs.cache
+C:\Users\ZAFER\source\repos\Yaş Hesaplama\obj\Debug\Yaş Hesaplama.exe
+C:\Users\ZAFER\source\repos\Yaş Hesaplama\obj\Debug\Yaş Hesaplama.pdb
+C:\ZAFER\Eğitimlerde oluşan dosyalar\c#\Yaş Hesaplama\bin\Debug\Yaş Hesaplama.exe.config
+C:\ZAFER\Eğitimlerde oluşan dosyalar\c#\Yaş Hesaplama\bin\Debug\Yaş Hesaplama.exe
+C:\ZAFER\Eğitimlerde oluşan dosyalar\c#\Yaş Hesaplama\bin\Debug\Yaş Hesaplama.pdb
+C:\ZAFER\Eğitimlerde oluşan dosyalar\c#\Yaş Hesaplama\obj\Debug\Yaş Hesaplama.csproj.AssemblyReference.cache
+C:\ZAFER\Eğitimlerde oluşan dosyalar\c#\Yaş Hesaplama\obj\Debug\Yaş_Hesaplama.Form1.resources
+C:\ZAFER\Eğitimlerde oluşan dosyalar\c#\Yaş Hesaplama\obj\Debug\Yaş_Hesaplama.Properties.Resources.resources
+C:\ZAFER\Eğitimlerde oluşan dosyalar\c#\Yaş Hesaplama\obj\Debug\Yaş Hesaplama.csproj.GenerateResource.cache
+C:\ZAFER\Eğitimlerde oluşan dosyalar\c#\Yaş Hesaplama\obj\Debug\Yaş Hesaplama.csproj.CoreCompileInputs.cache
+C:\ZAFER\Eğitimlerde oluşan dosyalar\c#\Yaş Hesaplama\obj\Debug\Yaş Hesaplama.exe
+C:\ZAFER\Eğitimlerde oluşan dosyalar\c#\Yaş Hesaplama\obj\Debug\Yaş Hesaplama.pdb
